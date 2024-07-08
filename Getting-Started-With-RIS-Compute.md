@@ -47,7 +47,7 @@ You will be prompted for your account password after that - this is your WUSTL a
 Now that you are connected to RIS Compute, there are a number of ways to execute scripts/programs. The RIS compute environment is a virtual image and has its own paths to the RIS Storage filesystem. The first step you will want to take is to establish a mapping of the RIS storage paths so RIS compute can access them, and preferably to make them compatible. The example below shows how to do so for opening an environment through the command line:
 
 ```console
-export LSF_DOCKER_VOLUMES='/storage1/fs1/{COMPUTEGROUP}/Active://storage1.ris.wustl.edu///{COMPUTEGROUP} //Active /scratch1/fs1//{COMPUTEGROUP}:/scratch1/fs1//{COMPUTEGROUP}'
+export LSF_DOCKER_VOLUMES='/storage1/fs1/{COMPUTEGROUP}/Active://storage1.ris.wustl.edu//{COMPUTEGROUP}//Active /scratch1/fs1//{COMPUTEGROUP}:/scratch1/fs1//{COMPUTEGROUP}'
 ```
 For the Johnston lab - where the compute group is "johnstonkj" - it looks like this:
 ![image](https://github.com/CAHSPER/MedicareIRL/assets/59625419/fccc4bce-21a2-4272-b1d0-4004218cff2b)
